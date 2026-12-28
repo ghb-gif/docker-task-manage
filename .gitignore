@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Vim temporary files
+*.swp
+*.swo
+*.swx
+
+# Go build output
+backend/task-manager
+
+# Logs
+*.log
