@@ -1,5 +1,7 @@
 # Environment variables
 .env
+.env.*
+!.env.example
 
 # Vim temporary files
 *.swp
@@ -9,5 +11,21 @@
 # Go build output
 backend/task-manager
 
+# Node.js
+node_modules/
+dist/
+build/
+
+# Temporary files
+.tmp/
+.temp/
+tmp/
+
 # Logs
 *.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
